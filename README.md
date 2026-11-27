@@ -101,7 +101,7 @@ nodejs-app/
 
 ![Intances](./screenshots/instances.png)
 
-![Jenkins Build](./screenshots/jenkins-build.png)
+![Jenkins Build](./screenshots/Jenkins-build.png)
 
 ![Github Repositories](./screenshots/github-repo.png)
 
