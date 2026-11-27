@@ -97,16 +97,19 @@ nodejs-app/
 
 ## 📸 Project Screenshots
 
-### Chromify Homepage
-
+### Instances
 ![Intances](./screenshots/instances.png)
 
+### Jenkins Build
 ![Jenkins Build](./screenshots/Jenkins-build.png)
 
+### Github Repositories
 ![Github Repositories](./screenshots/github-repo.png)
 
+### Webhooks Automation
 ![webhooks](./screenshots/webhooks.png)
 
+### Chromify Homepage
 ![Chromify Homepage](./screenshots/chromify-homepage.png)
 
 
